@@ -1,0 +1,1 @@
+[595](https://wordproject.org/bibles/am/19/117.htm#0)
